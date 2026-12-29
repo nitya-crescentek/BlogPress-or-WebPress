@@ -1,44 +1,39 @@
-# Copyright (C) 2026 Nitya
+# Copyright (C) 2026 Nitya Saha
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: WebPress 1.0.0\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/webpress\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-09-30T14:10:48+00:00\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
+"POT-Creation-Date: 2026-12-29T11:30:47+00:00\n"
+"Project-Id-Version: WebPress 1.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/webpress\n"
 "X-Domain: webpress\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #. Theme Name of the theme
-#: style.css
+#: style.css:2
 #: inc/class-dashboard.php:49
 #: inc/class-dashboard.php:50
 #: inc/structure/footer.php:81
 msgid "WebPress"
 msgstr ""
 
-#. Theme URI of the theme
-#: style.css
-msgid "https://codesocials.com"
-msgstr ""
-
 #. Description of the theme
-#: style.css
+#: style.css:5
 msgid "A lightweight, classic blogging theme built around the Customizer. WebPress gives you 71 colour controls, dynamic typography, six sidebar layouts, six positions for the primary menu, and ten widget areas — all without a page builder. Its front-end CSS and JavaScript total roughly 7 KB gzipped on a default install. Fully responsive, RTL-ready and internationalised."
 msgstr ""
 
 #. Author of the theme
-#: style.css
-msgid "Nitya"
+#: style.css:3
+msgid "Nitya Saha"
 msgstr ""
 
 #. Author URI of the theme
-#: style.css
+#: style.css:4
 msgid "https://nitya.codesocials.com/"
 msgstr ""
 
@@ -78,10 +73,10 @@ msgstr ""
 msgid "It looks like nothing was found at this location. Maybe try searching?"
 msgstr ""
 
-#: content-link.php:76
+#: content-link.php:84
 #: content-page.php:65
 #: content-single.php:64
-#: content.php:108
+#: content.php:116
 msgid "Pages:"
 msgstr ""
 
@@ -89,7 +84,7 @@ msgstr ""
 msgid "Primary Menu"
 msgstr ""
 
-#: inc/class-dashboard.php:108
+#: inc/class-dashboard.php:107
 msgid "Dashboard"
 msgstr ""
 
@@ -164,314 +159,326 @@ msgstr ""
 msgid "Choose Color"
 msgstr ""
 
-#: inc/customizer.php:270
+#: inc/customizer.php:271
 msgid "Typography"
 msgstr ""
 
-#: inc/customizer.php:282
+#: inc/customizer.php:283
 msgid "Font Manager"
 msgstr ""
 
-#: inc/customizer.php:327
+#: inc/customizer.php:328
 msgid "Choose Font"
 msgstr ""
 
-#: inc/customizer.php:342
+#: inc/customizer.php:343
 msgid "Google font-display"
 msgstr ""
 
-#: inc/customizer.php:346
+#: inc/customizer.php:347
 msgid "Learn about font-display"
 msgstr ""
 
-#: inc/customizer.php:350
+#: inc/customizer.php:351
 msgid "Auto"
 msgstr ""
 
-#: inc/customizer.php:351
+#: inc/customizer.php:352
 msgid "Block"
 msgstr ""
 
-#: inc/customizer.php:352
+#: inc/customizer.php:353
 msgid "Swap"
 msgstr ""
 
-#: inc/customizer.php:353
+#: inc/customizer.php:354
 msgid "Fallback"
 msgstr ""
 
-#: inc/customizer.php:354
+#: inc/customizer.php:355
 msgid "Optional"
 msgstr ""
 
-#: inc/customizer.php:376
+#: inc/customizer.php:377
 msgid "Typography Manager"
 msgstr ""
 
-#: inc/customizer.php:441
+#: inc/customizer.php:442
 msgid "Configure"
 msgstr ""
 
-#: inc/customizer.php:451
+#: inc/customizer.php:452
 #: inc/meta-box.php:62
 msgid "Layout"
 msgstr ""
 
-#: inc/customizer.php:459
+#: inc/customizer.php:460
+#: inc/meta-box.php:94
 msgid "Container"
 msgstr ""
 
-#: inc/customizer.php:481
+#: inc/customizer.php:482
 msgid "Container Width"
 msgstr ""
 
-#: inc/customizer.php:503
+#: inc/customizer.php:516
+msgid "Narrow Content Width"
+msgstr ""
+
+#: inc/customizer.php:517
+msgid "The width of the content column on anything set to the Narrow container layout."
+msgstr ""
+
+#: inc/customizer.php:539
 #: inc/customizer/fields/top-bar.php:16
-#: inc/general.php:150
+#: inc/general.php:154
 #: assets/dist/customizer.js:1
 msgid "Top Bar"
 msgstr ""
 
-#: inc/customizer.php:523
+#: inc/customizer.php:559
 msgid "Top Bar Width"
 msgstr ""
 
-#: inc/customizer.php:526
-#: inc/customizer.php:552
-#: inc/customizer.php:687
-#: inc/customizer.php:713
-#: inc/customizer.php:772
-#: inc/customizer.php:798
-#: inc/customizer.php:1160
-#: inc/customizer.php:1186
+#: inc/customizer.php:562
+#: inc/customizer.php:588
+#: inc/customizer.php:723
+#: inc/customizer.php:749
+#: inc/customizer.php:808
+#: inc/customizer.php:834
+#: inc/customizer.php:1231
+#: inc/customizer.php:1257
 msgid "Full"
 msgstr ""
 
-#: inc/customizer.php:527
-#: inc/customizer.php:553
-#: inc/customizer.php:688
-#: inc/customizer.php:712
-#: inc/customizer.php:773
-#: inc/customizer.php:797
-#: inc/customizer.php:1161
-#: inc/customizer.php:1185
-#: inc/meta-box.php:178
+#: inc/customizer.php:563
+#: inc/customizer.php:589
+#: inc/customizer.php:724
+#: inc/customizer.php:748
+#: inc/customizer.php:809
+#: inc/customizer.php:833
+#: inc/customizer.php:1232
+#: inc/customizer.php:1256
 msgid "Contained"
 msgstr ""
 
-#: inc/customizer.php:549
+#: inc/customizer.php:585
 msgid "Top Bar Inner Width"
 msgstr ""
 
-#: inc/customizer.php:575
+#: inc/customizer.php:611
 msgid "Top Bar Alignment"
 msgstr ""
 
-#: inc/customizer.php:578
-#: inc/customizer.php:737
-#: inc/customizer.php:822
-#: inc/customizer.php:937
-#: inc/customizer.php:1238
+#: inc/customizer.php:614
+#: inc/customizer.php:773
+#: inc/customizer.php:858
+#: inc/customizer.php:973
+#: inc/customizer.php:1309
 msgid "Left"
 msgstr ""
 
-#: inc/customizer.php:579
-#: inc/customizer.php:738
-#: inc/customizer.php:823
-#: inc/customizer.php:1239
+#: inc/customizer.php:615
+#: inc/customizer.php:774
+#: inc/customizer.php:859
+#: inc/customizer.php:1310
 msgid "Center"
 msgstr ""
 
-#: inc/customizer.php:580
-#: inc/customizer.php:739
-#: inc/customizer.php:824
-#: inc/customizer.php:936
-#: inc/customizer.php:1240
+#: inc/customizer.php:616
+#: inc/customizer.php:775
+#: inc/customizer.php:860
+#: inc/customizer.php:972
+#: inc/customizer.php:1311
 msgid "Right"
 msgstr ""
 
-#: inc/customizer.php:591
+#: inc/customizer.php:627
 #: inc/customizer/fields/header.php:16
-#: inc/general.php:143
+#: inc/general.php:147
 #: assets/dist/customizer.js:1
 msgid "Header"
 msgstr ""
 
-#: inc/customizer.php:611
+#: inc/customizer.php:647
 msgid "Header Presets"
 msgstr ""
 
-#: inc/customizer.php:614
+#: inc/customizer.php:650
 msgid "Current"
 msgstr ""
 
-#: inc/customizer.php:615
-#: inc/meta-box.php:142
-#: inc/meta-box.php:158
-#: inc/meta-box.php:176
+#: inc/customizer.php:651
+#: inc/customizer/fields/style-variations.php:33
+#: inc/meta-box.php:143
+#: inc/meta-box.php:159
+#: inc/meta-box.php:177
 #: assets/dist/customizer.js:1
 #: assets/dist/customizer.js:3
 msgid "Default"
 msgstr ""
 
-#: inc/customizer.php:616
+#: inc/customizer.php:652
+#: inc/customizer.php:1551
 msgid "Classic"
 msgstr ""
 
-#: inc/customizer.php:617
+#: inc/customizer.php:653
 msgid "Navigation Before"
 msgstr ""
 
-#: inc/customizer.php:618
+#: inc/customizer.php:654
 msgid "Navigation After"
 msgstr ""
 
-#: inc/customizer.php:619
+#: inc/customizer.php:655
 msgid "Navigation Before - Centered"
 msgstr ""
 
-#: inc/customizer.php:620
+#: inc/customizer.php:656
 msgid "Navigation After - Centered"
 msgstr ""
 
-#: inc/customizer.php:621
+#: inc/customizer.php:657
 msgid "Navigation Left"
 msgstr ""
 
-#: inc/customizer.php:684
+#: inc/customizer.php:720
 msgid "Header Width"
 msgstr ""
 
-#: inc/customizer.php:709
+#: inc/customizer.php:745
 msgid "Inner Header Width"
 msgstr ""
 
-#: inc/customizer.php:734
+#: inc/customizer.php:770
 msgid "Header Alignment"
 msgstr ""
 
-#: inc/customizer.php:749
+#: inc/customizer.php:785
 #: inc/customizer/fields/primary-navigation.php:23
 #: assets/dist/customizer.js:1
 msgid "Primary Navigation"
 msgstr ""
 
-#: inc/customizer.php:769
+#: inc/customizer.php:805
 msgid "Navigation Width"
 msgstr ""
 
-#: inc/customizer.php:794
+#: inc/customizer.php:830
 msgid "Inner Navigation Width"
 msgstr ""
 
-#: inc/customizer.php:819
+#: inc/customizer.php:855
 msgid "Navigation Alignment"
 msgstr ""
 
-#: inc/customizer.php:845
+#: inc/customizer.php:881
 msgid "Navigation Location"
 msgstr ""
 
-#: inc/customizer.php:848
+#: inc/customizer.php:884
 msgid "Below Header"
 msgstr ""
 
-#: inc/customizer.php:849
+#: inc/customizer.php:885
 msgid "Above Header"
 msgstr ""
 
-#: inc/customizer.php:850
+#: inc/customizer.php:886
 msgid "Float Right"
 msgstr ""
 
-#: inc/customizer.php:851
+#: inc/customizer.php:887
 msgid "Float Left"
 msgstr ""
 
-#: inc/customizer.php:852
-#: inc/general.php:142
-#: inc/meta-box.php:144
+#: inc/customizer.php:888
+#: inc/customizer.php:1079
+#: inc/general.php:146
+#: inc/meta-box.php:145
 msgid "Left Sidebar"
 msgstr ""
 
-#: inc/customizer.php:853
-#: inc/general.php:141
-#: inc/meta-box.php:143
+#: inc/customizer.php:889
+#: inc/customizer.php:1078
+#: inc/general.php:145
+#: inc/meta-box.php:144
 msgid "Right Sidebar"
 msgstr ""
 
-#: inc/customizer.php:854
+#: inc/customizer.php:890
 msgid "No Navigation"
 msgstr ""
 
-#: inc/customizer.php:875
+#: inc/customizer.php:911
 msgid "Navigation Drop Point"
 msgstr ""
 
-#: inc/customizer.php:876
+#: inc/customizer.php:912
 msgid "The width when the navigation ceases to float and drops below your logo."
 msgstr ""
 
-#: inc/customizer.php:908
+#: inc/customizer.php:944
 msgid "Navigation Dropdown"
 msgstr ""
 
-#: inc/customizer.php:911
+#: inc/customizer.php:947
 msgid "Hover"
 msgstr ""
 
-#: inc/customizer.php:912
+#: inc/customizer.php:948
 msgid "Click - Menu Item"
 msgstr ""
 
-#: inc/customizer.php:913
+#: inc/customizer.php:949
 msgid "Click - Arrow"
 msgstr ""
 
-#: inc/customizer.php:933
+#: inc/customizer.php:969
 msgid "Dropdown Direction"
 msgstr ""
 
-#: inc/customizer.php:957
+#: inc/customizer.php:993
 #: inc/customizer/fields/primary-navigation.php:166
 msgid "Navigation Search"
 msgstr ""
 
-#: inc/customizer.php:960
-#: inc/customizer.php:1264
+#: inc/customizer.php:996
+#: inc/customizer.php:1335
 msgid "Enable"
 msgstr ""
 
-#: inc/customizer.php:961
-#: inc/customizer.php:1265
+#: inc/customizer.php:997
+#: inc/customizer.php:1336
 msgid "Disable"
 msgstr ""
 
-#: inc/customizer.php:984
+#: inc/customizer.php:1020
 msgid "Enable navigation search modal"
 msgstr ""
 
-#: inc/customizer.php:1006
+#: inc/customizer.php:1042
 msgid "Content Layout"
 msgstr ""
 
-#: inc/customizer.php:1009
+#: inc/customizer.php:1045
 msgid "Separate Containers"
 msgstr ""
 
-#: inc/customizer.php:1010
+#: inc/customizer.php:1046
 msgid "One Container"
 msgstr ""
 
-#: inc/customizer.php:1030
+#: inc/customizer.php:1066
 msgid "Container Alignment"
 msgstr ""
 
-#: inc/customizer.php:1033
+#: inc/customizer.php:1069
 msgid "Boxes"
 msgstr ""
 
-#: inc/customizer.php:1034
+#: inc/customizer.php:1070
 #: inc/customizer/fields/back-to-top.php:122
 #: inc/customizer/fields/body.php:55
 #: inc/customizer/fields/buttons.php:118
@@ -486,197 +493,229 @@ msgstr ""
 msgid "Text"
 msgstr ""
 
-#: inc/customizer.php:1044
-#: inc/meta-box.php:88
-msgid "Sidebars"
+#: inc/customizer.php:1080
+#: inc/meta-box.php:146
+msgid "No Sidebars"
 msgstr ""
 
-#: inc/customizer.php:1063
-#: inc/meta-box.php:139
+#: inc/customizer.php:1081
+#: inc/meta-box.php:147
+msgid "Both Sidebars"
+msgstr ""
+
+#: inc/customizer.php:1082
+#: inc/meta-box.php:148
+msgid "Both Sidebars on Left"
+msgstr ""
+
+#: inc/customizer.php:1083
+#: inc/meta-box.php:149
+msgid "Both Sidebars on Right"
+msgstr ""
+
+#: inc/customizer.php:1088
+msgid "Narrow keeps the content column at the narrow width set under Layout > Container. Full Width stretches the content across the screen."
+msgstr ""
+
+#: inc/customizer.php:1093
+msgid "Pages"
+msgstr ""
+
+#: inc/customizer.php:1094
+msgid "The layout for pages. Each page can override it from the Layout box in the editor."
+msgstr ""
+
+#: inc/customizer.php:1114
+#: inc/customizer.php:1172
+#: inc/customizer.php:1500
+#: inc/meta-box.php:170
+msgid "Container Layout"
+msgstr ""
+
+#: inc/customizer.php:1138
+#: inc/customizer.php:1196
+#: inc/customizer.php:1524
+#: inc/meta-box.php:140
 msgid "Sidebar Layout"
 msgstr ""
 
-#: inc/customizer.php:1066
-#: inc/customizer.php:1094
-#: inc/customizer.php:1122
-msgid "Sidebar / Content"
+#: inc/customizer.php:1139
+msgid "Also used for the 404 page."
 msgstr ""
 
-#: inc/customizer.php:1067
-#: inc/customizer.php:1095
-#: inc/customizer.php:1123
-msgid "Content / Sidebar"
+#: inc/customizer.php:1151
+msgid "Single Posts"
 msgstr ""
 
-#: inc/customizer.php:1068
-#: inc/customizer.php:1096
-#: inc/customizer.php:1124
-msgid "Content (no sidebars)"
+#: inc/customizer.php:1152
+msgid "The layout for single posts and other single post types. Each post can override it from the Layout box in the editor."
 msgstr ""
 
-#: inc/customizer.php:1069
-#: inc/customizer.php:1097
-#: inc/customizer.php:1125
-msgid "Sidebar / Content / Sidebar"
-msgstr ""
-
-#: inc/customizer.php:1070
-#: inc/customizer.php:1098
-#: inc/customizer.php:1126
-msgid "Sidebar / Sidebar / Content"
-msgstr ""
-
-#: inc/customizer.php:1071
-#: inc/customizer.php:1099
-#: inc/customizer.php:1127
-msgid "Content / Sidebar / Sidebar"
-msgstr ""
-
-#: inc/customizer.php:1091
-msgid "Blog Sidebar Layout"
-msgstr ""
-
-#: inc/customizer.php:1119
-msgid "Single Post Sidebar Layout"
-msgstr ""
-
-#: inc/customizer.php:1137
+#: inc/customizer.php:1208
 #: assets/dist/customizer.js:1
 msgid "Footer"
 msgstr ""
 
-#: inc/customizer.php:1157
+#: inc/customizer.php:1228
 msgid "Footer Width"
 msgstr ""
 
-#: inc/customizer.php:1182
+#: inc/customizer.php:1253
 msgid "Inner Footer Width"
 msgstr ""
 
-#: inc/customizer.php:1206
+#: inc/customizer.php:1277
 #: inc/customizer/fields/footer-widgets.php:16
-#: inc/meta-box.php:93
-#: inc/meta-box.php:155
+#: inc/meta-box.php:99
+#: inc/meta-box.php:156
 msgid "Footer Widgets"
 msgstr ""
 
-#: inc/customizer.php:1235
+#: inc/customizer.php:1306
 msgid "Footer Bar Alignment"
 msgstr ""
 
-#: inc/customizer.php:1261
+#: inc/customizer.php:1332
 msgid "Back to Top Button"
 msgstr ""
 
-#: inc/customizer.php:1279
+#: inc/customizer.php:1350
 msgid "Button Position"
 msgstr ""
 
-#: inc/customizer.php:1283
+#: inc/customizer.php:1354
 msgid "Bottom Right"
 msgstr ""
 
-#: inc/customizer.php:1284
+#: inc/customizer.php:1355
 msgid "Bottom Left"
 msgstr ""
 
-#: inc/customizer.php:1289
+#: inc/customizer.php:1360
 msgid "Button Size"
 msgstr ""
 
-#: inc/customizer.php:1290
+#: inc/customizer.php:1361
 msgid "Width and height of the button, in pixels."
 msgstr ""
 
-#: inc/customizer.php:1301
+#: inc/customizer.php:1372
 msgid "Border Radius"
 msgstr ""
 
-#: inc/customizer.php:1302
+#: inc/customizer.php:1373
 msgid "Use half the button size for a circle."
 msgstr ""
 
-#: inc/customizer.php:1313
+#: inc/customizer.php:1384
 msgid "Distance From Edge"
 msgstr ""
 
-#: inc/customizer.php:1314
+#: inc/customizer.php:1385
 msgid "Space between the button and the edge of the screen, in pixels."
 msgstr ""
 
-#: inc/customizer.php:1325
+#: inc/customizer.php:1396
 msgid "Show After Scrolling"
 msgstr ""
 
-#: inc/customizer.php:1326
+#: inc/customizer.php:1397
 msgid "How far down the page the visitor must scroll before the button appears, in pixels."
 msgstr ""
 
-#: inc/customizer.php:1336
+#: inc/customizer.php:1407
 msgid "Scroll Speed"
 msgstr ""
 
-#: inc/customizer.php:1337
+#: inc/customizer.php:1408
 msgid "Duration of the scroll animation, in milliseconds."
 msgstr ""
 
-#: inc/customizer.php:1396
+#: inc/customizer.php:1467
 msgid "Smooth Scrolling"
 msgstr ""
 
-#: inc/customizer.php:1397
+#: inc/customizer.php:1468
 msgid "Animate the scroll instead of jumping straight to the top."
 msgstr ""
 
-#: inc/customizer.php:1408
-msgid "Blog"
+#: inc/customizer.php:1479
+msgid "Blog & Archives"
 msgstr ""
 
-#: inc/customizer.php:1427
+#: inc/customizer.php:1480
+msgid "The layout for the blog, category, tag, author, date and search results pages."
+msgstr ""
+
+#: inc/customizer.php:1547
+msgid "Post Layout"
+msgstr ""
+
+#: inc/customizer.php:1548
+msgid "Classic stacks full width posts, List puts the featured image beside the text, and Grid arranges posts in columns."
+msgstr ""
+
+#: inc/customizer.php:1552
+msgid "List"
+msgstr ""
+
+#: inc/customizer.php:1553
+msgid "Grid"
+msgstr ""
+
+#: inc/customizer.php:1574
+msgid "Grid Columns"
+msgstr ""
+
+#: inc/customizer.php:1575
+msgid "Tablets show up to two columns and phones show one."
+msgstr ""
+
+#: inc/customizer.php:1601
 msgid "Content Type"
 msgstr ""
 
-#: inc/customizer.php:1430
+#: inc/customizer.php:1604
 msgid "Full Content"
 msgstr ""
 
-#: inc/customizer.php:1431
+#: inc/customizer.php:1605
 msgid "Excerpt"
 msgstr ""
 
-#: inc/customizer.php:1441
+#: inc/customizer.php:1615
 msgid "General"
 msgstr ""
 
-#: inc/customizer.php:1459
+#: inc/customizer.php:1633
 msgid "Underline Links"
 msgstr ""
 
-#: inc/customizer.php:1460
+#: inc/customizer.php:1634
 msgid "Add underlines to your links in your main content areas."
 msgstr ""
 
-#: inc/customizer.php:1463
+#: inc/customizer.php:1637
 msgid "Always"
 msgstr ""
 
-#: inc/customizer.php:1464
+#: inc/customizer.php:1638
 msgid "On hover"
 msgstr ""
 
-#: inc/customizer.php:1465
+#: inc/customizer.php:1639
 msgid "Not on hover"
 msgstr ""
 
-#: inc/customizer.php:1466
+#: inc/customizer.php:1640
 msgid "Never"
 msgstr ""
 
-#: inc/customizer.php:1485
+#: inc/customizer.php:1659
 msgid "Cache dynamic CSS"
 msgstr ""
 
-#: inc/customizer.php:1486
+#: inc/customizer.php:1660
 msgid "Cache CSS generated by your options to boost performance."
 msgstr ""
 
@@ -821,8 +860,8 @@ msgid "Content"
 msgstr ""
 
 #: inc/customizer/fields/content.php:147
-#: inc/meta-box.php:185
-#: inc/meta-box.php:187
+#: inc/meta-box.php:199
+#: inc/meta-box.php:201
 msgid "Content Title"
 msgstr ""
 
@@ -871,7 +910,7 @@ msgid "Heading 6 (H6) Color"
 msgstr ""
 
 #: inc/customizer/fields/footer-bar.php:16
-#: inc/general.php:149
+#: inc/general.php:153
 #: assets/dist/customizer.js:1
 msgid "Footer Bar"
 msgstr ""
@@ -991,132 +1030,172 @@ msgstr ""
 msgid "Sidebar Widgets"
 msgstr ""
 
-#: inc/defaults.php:71
+#: inc/customizer/fields/style-variations.php:13
+msgid "Warm Serif"
+msgstr ""
+
+#: inc/customizer/fields/style-variations.php:14
+msgid "Forest"
+msgstr ""
+
+#: inc/customizer/fields/style-variations.php:15
+msgid "Midnight"
+msgstr ""
+
+#: inc/customizer/fields/style-variations.php:16
+msgid "Rose"
+msgstr ""
+
+#: inc/customizer/fields/style-variations.php:61
+#: assets/dist/customizer.js:3
+msgid "System fonts"
+msgstr ""
+
+#: inc/customizer/fields/style-variations.php:83
+msgid "Style Variations"
+msgstr ""
+
+#: inc/customizer/fields/style-variations.php:97
+msgid "Style"
+msgstr ""
+
+#: inc/customizer/fields/style-variations.php:98
+msgid "Changes your global colors, button colors and fonts together. You can still adjust each one afterwards."
+msgstr ""
+
+#: inc/customizer/fields/style-variations.php:113
+msgid "Fonts"
+msgstr ""
+
+#: inc/customizer/fields/style-variations.php:114
+msgid "These fonts load from your own site. System fonts are the fastest choice. Fonts set under Typography are used first."
+msgstr ""
+
+#: inc/defaults.php:79
 msgid "Contrast"
 msgstr ""
 
 #. translators: Contrast number
-#: inc/defaults.php:77
-#: inc/defaults.php:83
+#: inc/defaults.php:85
+#: inc/defaults.php:91
 #, php-format
 msgid "Contrast %s"
 msgstr ""
 
-#: inc/defaults.php:88
+#: inc/defaults.php:96
 #: assets/dist/customizer.js:1
 msgid "Base"
 msgstr ""
 
 #. translators: Base number
-#: inc/defaults.php:94
-#: inc/defaults.php:100
+#: inc/defaults.php:102
+#: inc/defaults.php:108
 #, php-format
 msgid "Base %s"
 msgstr ""
 
-#: inc/defaults.php:105
+#: inc/defaults.php:113
 msgid "Accent"
 msgstr ""
 
-#: inc/general.php:69
-#: inc/general.php:84
+#: inc/general.php:73
+#: inc/general.php:88
 #: inc/structure/navigation.php:362
 #: inc/structure/navigation.php:454
 msgid "Open Sub-Menu"
 msgstr ""
 
-#: inc/general.php:70
-#: inc/general.php:85
+#: inc/general.php:74
+#: inc/general.php:89
 msgid "Close Sub-Menu"
 msgstr ""
 
-#: inc/general.php:103
+#: inc/general.php:107
 #: inc/structure/navigation.php:526
 #: inc/structure/navigation.php:563
 #: inc/structure/navigation.php:600
 msgid "Open Search Bar"
 msgstr ""
 
-#: inc/general.php:104
+#: inc/general.php:108
 msgid "Close Search Bar"
 msgstr ""
 
-#: inc/general.php:144
+#: inc/general.php:148
 msgid "Footer Widget 1"
 msgstr ""
 
-#: inc/general.php:145
+#: inc/general.php:149
 msgid "Footer Widget 2"
 msgstr ""
 
-#: inc/general.php:146
+#: inc/general.php:150
 msgid "Footer Widget 3"
 msgstr ""
 
-#: inc/general.php:147
+#: inc/general.php:151
 msgid "Footer Widget 4"
 msgstr ""
 
-#: inc/general.php:148
+#: inc/general.php:152
 msgid "Footer Widget 5"
 msgstr ""
 
-#: inc/meta-box.php:98
-#: inc/meta-box.php:182
+#: inc/meta-box.php:89
+msgid "Sidebars"
+msgstr ""
+
+#: inc/meta-box.php:104
+#: inc/meta-box.php:196
 msgid "Disable Elements"
 msgstr ""
 
-#: inc/meta-box.php:103
-#: inc/meta-box.php:169
-msgid "Content Container"
-msgstr ""
-
-#: inc/meta-box.php:145
-msgid "No Sidebars"
-msgstr ""
-
-#: inc/meta-box.php:146
-msgid "Both Sidebars"
-msgstr ""
-
-#: inc/meta-box.php:147
-msgid "Both Sidebars on Left"
-msgstr ""
-
-#: inc/meta-box.php:148
-msgid "Both Sidebars on Right"
-msgstr ""
-
-#: inc/meta-box.php:159
+#: inc/meta-box.php:160
 msgid "0 Widgets"
 msgstr ""
 
-#: inc/meta-box.php:160
+#: inc/meta-box.php:161
 msgid "1 Widgets"
 msgstr ""
 
-#: inc/meta-box.php:161
+#: inc/meta-box.php:162
 msgid "2 Widgets"
 msgstr ""
 
-#: inc/meta-box.php:162
+#: inc/meta-box.php:163
 msgid "3 Widgets"
 msgstr ""
 
-#: inc/meta-box.php:163
+#: inc/meta-box.php:164
 msgid "4 Widgets"
 msgstr ""
 
-#: inc/meta-box.php:164
+#: inc/meta-box.php:165
 msgid "5 Widgets"
 msgstr ""
 
-#: inc/meta-box.php:172
-msgid "Choose your content container type."
+#: inc/meta-box.php:173
+msgid "Default uses the layout set in Appearance > Customize > Layout."
 msgstr ""
 
-#: inc/meta-box.php:177
-msgid "Full Width"
+#: inc/meta-box.php:183
+msgid "Page Builder Mode"
+msgstr ""
+
+#: inc/meta-box.php:186
+msgid "Removes the content padding so a page builder can control the spacing."
+msgstr ""
+
+#: inc/meta-box.php:190
+msgid "Off"
+msgstr ""
+
+#: inc/meta-box.php:191
+msgid "Full width, no padding"
+msgstr ""
+
+#: inc/meta-box.php:192
+msgid "Contained, no padding"
 msgstr ""
 
 #. translators: 1: Search query name
@@ -1308,6 +1387,19 @@ msgctxt "submit button"
 msgid "Search"
 msgstr ""
 
+#: inc/theme-functions.php:85
+#: assets/dist/customizer.js:1
+msgid "Normal"
+msgstr ""
+
+#: inc/theme-functions.php:86
+msgid "Narrow"
+msgstr ""
+
+#: inc/theme-functions.php:87
+msgid "Full Width"
+msgstr ""
+
 #: no-results.php:27
 msgid "Nothing Found"
 msgstr ""
@@ -1447,10 +1539,6 @@ msgid "System Default"
 msgstr ""
 
 #: assets/dist/customizer.js:1
-msgid "Normal"
-msgstr ""
-
-#: assets/dist/customizer.js:1
 msgid "Bold"
 msgstr ""
 
@@ -1541,10 +1629,6 @@ msgstr ""
 
 #: assets/dist/customizer.js:3
 msgid "Close"
-msgstr ""
-
-#: assets/dist/customizer.js:3
-msgid "System fonts"
 msgstr ""
 
 #: assets/dist/customizer.js:3
@@ -1681,41 +1765,143 @@ msgid "This will delete all of your customizer settings. It cannot be undone."
 msgstr ""
 
 #: theme.json
+#: styles/forest.json
+#: styles/midnight.json
+#: styles/rose.json
+#: styles/warm-serif.json
 msgctxt "Color name"
 msgid "Contrast"
 msgstr ""
 
 #: theme.json
+#: styles/forest.json
+#: styles/midnight.json
+#: styles/rose.json
+#: styles/warm-serif.json
 msgctxt "Color name"
 msgid "Contrast 2"
 msgstr ""
 
 #: theme.json
+#: styles/forest.json
+#: styles/midnight.json
+#: styles/rose.json
+#: styles/warm-serif.json
 msgctxt "Color name"
 msgid "Contrast 3"
 msgstr ""
 
 #: theme.json
+#: styles/forest.json
+#: styles/midnight.json
+#: styles/rose.json
+#: styles/warm-serif.json
 msgctxt "Color name"
 msgid "Base"
 msgstr ""
 
 #: theme.json
+#: styles/forest.json
+#: styles/midnight.json
+#: styles/rose.json
+#: styles/warm-serif.json
 msgctxt "Color name"
 msgid "Base 2"
 msgstr ""
 
 #: theme.json
+#: styles/forest.json
+#: styles/midnight.json
+#: styles/rose.json
+#: styles/warm-serif.json
 msgctxt "Color name"
 msgid "Base 3"
 msgstr ""
 
 #: theme.json
+#: styles/forest.json
+#: styles/midnight.json
+#: styles/rose.json
+#: styles/warm-serif.json
 msgctxt "Color name"
 msgid "Accent"
 msgstr ""
 
 #: theme.json
+#: styles/forest.json
+#: styles/midnight.json
+#: styles/rose.json
+#: styles/typography/bold-sans.json
+#: styles/typography/editorial-serif.json
+#: styles/typography/friendly-sans.json
+#: styles/warm-serif.json
 msgctxt "Font family name"
 msgid "System Stack"
+msgstr ""
+
+#: styles/forest.json
+msgctxt "Style variation name"
+msgid "Forest"
+msgstr ""
+
+#: styles/forest.json
+msgctxt "Font family name"
+msgid "Merriweather"
+msgstr ""
+
+#: styles/midnight.json
+msgctxt "Style variation name"
+msgid "Midnight"
+msgstr ""
+
+#: styles/midnight.json
+msgctxt "Font family name"
+msgid "Inter"
+msgstr ""
+
+#: styles/rose.json
+msgctxt "Style variation name"
+msgid "Rose"
+msgstr ""
+
+#: styles/rose.json
+#: styles/typography/editorial-serif.json
+msgctxt "Font family name"
+msgid "Playfair Display"
+msgstr ""
+
+#: styles/typography/bold-sans.json
+msgctxt "Style variation name"
+msgid "Bold Sans"
+msgstr ""
+
+#: styles/typography/bold-sans.json
+msgctxt "Font family name"
+msgid "Montserrat"
+msgstr ""
+
+#: styles/typography/editorial-serif.json
+msgctxt "Style variation name"
+msgid "Editorial Serif"
+msgstr ""
+
+#: styles/typography/editorial-serif.json
+#: styles/warm-serif.json
+msgctxt "Font family name"
+msgid "Lora"
+msgstr ""
+
+#: styles/typography/friendly-sans.json
+msgctxt "Style variation name"
+msgid "Friendly Sans"
+msgstr ""
+
+#: styles/typography/friendly-sans.json
+msgctxt "Font family name"
+msgid "Poppins"
+msgstr ""
+
+#: styles/warm-serif.json
+msgctxt "Style variation name"
+msgid "Warm Serif"
 msgstr ""

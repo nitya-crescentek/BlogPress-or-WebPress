@@ -3,11 +3,11 @@ Contributors: nityasaha
 Donate link: https://buymeacoffee.com/nityasaha
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
-Tags: blog, one-column, two-columns, three-columns, left-sidebar, right-sidebar, custom-colors, custom-logo, custom-menu, editor-style, featured-images, footer-widgets, post-formats, rtl-language-support, sticky-post, theme-options, threaded-comments, translation-ready, wide-blocks
+Tags: blog, one-column, two-columns, three-columns, left-sidebar, right-sidebar, custom-colors, custom-logo, custom-menu, editor-style, featured-images, footer-widgets, post-formats, rtl-language-support, sticky-post, style-variations, theme-options, threaded-comments, translation-ready, wide-blocks
 Requires at least: 6.6
 Requires PHP: 7.4
 Tested up to: 7.2
-Stable tag: 1.0.3
+Stable tag: 1.1.0
 
 Fast, lightweight WordPress blog theme with 71 colour controls, six layouts, schema.org markup and 35 developer hooks.
 
@@ -25,7 +25,8 @@ stylesheet rather than shipped as a large stylesheet of unused rules, so a page 
 settings actually produce.
 
 Out of the box the theme uses a system font stack and makes no third-party requests — no external fonts, no CDN,
-no tracking. Icons are inline SVG by default rather than an icon font, so there is no extra font file to download.
+no tracking. If you choose one of the bundled fonts, it loads from your own site and only the font files a page needs
+are downloaded. Icons are inline SVG by default rather than an icon font, so there is no extra font file to download.
 
 = Search-engine friendly markup =
 
@@ -53,6 +54,10 @@ icon-only controls.
 
 * 71 colour settings covering the body, header, top bar, navigation, buttons, forms, sidebars, footer and the
   back-to-top control, built on a seven-colour global palette you can redefine
+* Five style variations — Default, Warm Serif, Forest, Midnight (dark) and Rose — that set the palette, button colors
+  and fonts together, and stay editable afterwards
+* Eight font choices — the system font stack, or Inter, Lora, Merriweather, Playfair Display, Poppins, Montserrat and
+  Playfair Display with Lora, all bundled with the theme
 * Dynamic typography — font family, size, weight, transform, line height and letter spacing per element, with the
   option to add Google Fonts if you want them
 * Separate layouts for pages, single posts and the blog and archives, each overridable per post or page:
@@ -75,7 +80,7 @@ with them automatically.
 
 = Translation and RTL =
 
-Fully internationalised with 366 translatable strings and a bundled .pot file, covering the PHP templates, the
+Fully internationalised with 400 translatable strings and a bundled .pot file, covering the PHP templates, the
 Customizer's React interface and the theme.json palette names. Ships with a right-to-left stylesheet for both the
 front end and the block editor.
 
@@ -212,8 +217,12 @@ No. The theme works on its own and does not bundle or require any builder plugin
 
 = Does WebPress load anything from third-party servers? =
 Not by default. The theme uses a system font stack and inline SVG icons, so a default install makes no external
-requests. If you add a Google Font in the Customizer's typography settings, that font is then requested from
+requests. The bundled fonts load from your own site. If you add a Google Font in the Customizer's typography settings, that font is then requested from
 Google. Remove it, or use the webpress_google_fonts_uri filter, to go back to no external requests.
+
+= How do I change the style or fonts? =
+Go to "Appearance > Customize > Style Variations". Choosing a style replaces your global colors, button colors and
+fonts. Colors you added yourself are kept. Fonts set in the Typography section are used before the ones chosen here.
 
 = Do I need an SEO plugin? =
 The theme already outputs schema.org microdata, semantic landmarks and a sensible heading structure, and supports
@@ -234,7 +243,7 @@ Use a child theme. WebPress provides 35 action hooks and 27 filters, and wraps i
 function_exists(), so most changes can be made without copying template files. See "Customizing WebPress" above.
 
 = Is WebPress translation ready? =
-Yes. It ships with a .pot file containing 366 strings in /languages/, and includes a right-to-left stylesheet.
+Yes. It ships with a .pot file containing 400 strings in /languages/, and includes a right-to-left stylesheet.
 
 == Copyright ==
 
@@ -258,6 +267,16 @@ http://underscores.me/
 
 = Bundled resources =
 
+Fonts — assets/fonts/, Latin and Latin Extended subsets packaged by Fontsource (https://fontsource.org)
+SIL Open Font License, Version 1.1 — https://openfontlicense.org
+The full license is included as OFL.txt in each font's folder.
+* Inter — Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)
+* Lora — Copyright 2011 The Lora Project Authors (https://github.com/cyrealtype/Lora-Cyrillic)
+* Merriweather — Copyright 2020 The Merriweather Project Authors (https://github.com/EbenSorkin/Merriweather4)
+* Montserrat — Copyright 2024 The Montserrat.Git Project Authors (https://github.com/JulietaUla/Montserrat.git)
+* Playfair Display — Copyright 2017 The Playfair Display Project Authors (https://github.com/clauseggers/Playfair-Display)
+* Poppins — Copyright 2020 The Poppins Project Authors (https://github.com/itfoundry/Poppins)
+
 selectWoo — inc/customizer/controls/js/selectWoo.min.js, inc/customizer/controls/css/selectWoo.min.css
 MIT License — https://github.com/woocommerce/selectWoo/blob/master/LICENSE.md
 Copyright (C) Automattic and select2 contributors
@@ -274,12 +293,12 @@ React DnD (with its Redux dependency) — compiled into assets/dist/customizer.j
 MIT License — https://github.com/react-dnd/react-dnd/blob/main/LICENSE
 Copyright (C) Dan Abramov
 
-= Source code =
-
-The files in assets/dist/ are compiled. Their uncompiled source is available at:
-TODO-ADD-PUBLIC-REPOSITORY-URL-BEFORE-SUBMITTING
 
 == Changelog ==
+
+= 1.1.0 =
+* New: style variations — Warm Serif, Forest, Midnight and Rose — under Appearance > Customize > Style Variations.
+* New: bundled fonts — Inter, Lora, Merriweather, Playfair Display, Poppins and Montserrat — served from your own site.
 
 = 1.0.3=
 * Compatibility with WordPress 7.2.

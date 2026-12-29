@@ -12,7 +12,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 // Set our theme version.
-define( 'WEBPRESS_VERSION', '1.0.3' );
+define( 'WEBPRESS_VERSION', '1.1.0' );
 
 if ( ! function_exists( 'webpress_setup' ) ) {
 	add_action( 'after_setup_theme', 'webpress_setup' );
@@ -94,6 +94,7 @@ require $theme_dir . '/inc/customizer.php';
 require $theme_dir . '/inc/markup.php';
 require $theme_dir . '/inc/plugin-compat.php';
 require $theme_dir . '/inc/block-editor.php';
+require $theme_dir . '/inc/style-variations.php';
 require $theme_dir . '/inc/class-typography.php';
 require $theme_dir . '/inc/class-html-attributes.php';
 require $theme_dir . '/inc/class-rest.php';

@@ -1,5 +1,5 @@
 body {
-	font-family: -apple-system, system-ui, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+	font-family: var(--webpress-body-font, -apple-system, system-ui, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol");
 	font-weight: normal;
 	text-transform: none;
 	font-size: 17px;
@@ -14,39 +14,39 @@ p {
 }
 
 h1, h2, h3, h4, h5, h6 {
-	font-family: inherit;
+	font-family: var(--webpress-heading-font, inherit);
 	font-size: 100%;
 	font-style: inherit;
-	font-weight: inherit;
+	font-weight: var(--webpress-heading-weight, inherit);
 }
 
 h1 {
-	font-family: inherit;
+	font-family: var(--webpress-heading-font, inherit);
 	font-size: 42px;
 	margin-bottom: 20px;
 	margin-top: 0;
 	line-height: 1.2em;
-	font-weight: normal;
+	font-weight: var(--webpress-heading-weight, normal);
 	text-transform: none;
 }
 
 h2 {
-	font-family: inherit;
+	font-family: var(--webpress-heading-font, inherit);
 	font-size: 35px;
 	margin-bottom: 20px;
 	margin-top: 0;
 	line-height: 1.2em;
-	font-weight: normal;
+	font-weight: var(--webpress-heading-weight, normal);
 	text-transform: none;
 }
 
 h3 {
-	font-family: inherit;
+	font-family: var(--webpress-heading-font, inherit);
 	font-size: 29px;
 	margin-bottom: 20px;
 	margin-top: 0;
 	line-height: 1.2em;
-	font-weight: normal;
+	font-weight: var(--webpress-heading-weight, normal);
 	text-transform: none;
 }
 
@@ -61,7 +61,7 @@ h5 {
 h4,
 h5,
 h6 {
-	font-family: inherit;
+	font-family: var(--webpress-heading-font, inherit);
 	margin-bottom: 20px;
 	margin-top: 0;
 }

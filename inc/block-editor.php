@@ -142,7 +142,7 @@ function webpress_add_inline_block_editor_styles( $editor_settings ) {
 			$editor_settings['styles'][] = array( 'css' => $google_fonts_import );
 		}
 
-		$editor_settings['styles'][] = array( 'css' => wp_strip_all_tags( webpress_do_inline_block_editor_css() ) );
+		$editor_settings['styles'][] = array( 'css' => wp_strip_all_tags( webpress_do_inline_block_editor_css() . webpress_get_style_variation_css() ) );
 
 		$editor_settings['styles'][] = array( 'css' => wp_strip_all_tags( WebPress_Typography::get_css( 'core' ) ) );
 	}

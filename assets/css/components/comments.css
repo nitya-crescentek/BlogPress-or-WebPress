@@ -3,9 +3,9 @@
 --------------------------------------------------------------*/
 #comments {
 	--bp-comment-accent: var(--webpress-focus-ring, #1e73be);
-	--bp-comment-border: rgba(0, 0, 0, 0.08);
-	--bp-comment-border-strong: rgba(0, 0, 0, 0.14);
-	--bp-comment-surface: rgba(0, 0, 0, 0.022);
+	--bp-comment-border: var(--webpress-line, rgba(0, 0, 0, 0.08));
+	--bp-comment-border-strong: var(--webpress-line, rgba(0, 0, 0, 0.14));
+	--bp-comment-surface: var(--webpress-line-soft, rgba(0, 0, 0, 0.022));
 	--bp-comment-gap: 20px;
 	--bp-comment-pad: 26px;
 	--bp-comment-indent: 34px;

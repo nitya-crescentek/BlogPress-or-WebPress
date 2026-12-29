@@ -72,6 +72,8 @@ if ( ! function_exists( 'webpress_get_defaults' ) ) {
 			'font_manager' => array(),
 			'typography' => array(),
 			'google_font_display' => 'auto',
+			'style_variation' => '',
+			'font_pairing' => '',
 			'global_colors' => array(
 				array(
 					'name' => __( 'Contrast', 'webpress' ),

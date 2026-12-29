@@ -250,6 +250,7 @@ if ( ! function_exists( 'webpress_customize_register' ) ) {
 		);
 
 		$fields_dir = trailingslashit( get_template_directory() ) . 'inc/customizer/fields';
+		require_once $fields_dir . '/style-variations.php';
 		require_once $fields_dir . '/body.php';
 		require_once $fields_dir . '/top-bar.php';
 		require_once $fields_dir . '/header.php';

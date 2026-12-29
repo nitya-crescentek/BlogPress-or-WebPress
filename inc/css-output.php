@@ -925,7 +925,7 @@ function webpress_enqueue_dynamic_css() {
 		$css = get_option( $cache_keys['css'] ) . '/* End cached CSS */';
 	}
 
-	$css = $css . webpress_no_cache_dynamic_css();
+	$css = $css . webpress_no_cache_dynamic_css() . webpress_get_style_variation_css();
 
 	wp_add_inline_style( 'webpress-style', wp_strip_all_tags( $css ) );
 }

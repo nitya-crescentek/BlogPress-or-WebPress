@@ -141,7 +141,7 @@ button,
 input,
 select,
 textarea {
-	font-family: -apple-system, system-ui, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+	font-family: var(--webpress-body-font, -apple-system, system-ui, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol");
 	font-weight: normal;
 	text-transform: none;
 	font-size: 17px;
@@ -158,14 +158,14 @@ h3,
 h4,
 h5,
 h6 {
-	font-family: inherit;
+	font-family: var(--webpress-heading-font, inherit);
 	font-size: 100%;
 	font-style: inherit;
-	font-weight: inherit;
+	font-weight: var(--webpress-heading-weight, inherit);
 }
 
 pre {
-	background: rgba(0, 0, 0, 0.05);
+	background: var(--webpress-line-soft, rgba(0, 0, 0, 0.05));
 	font-family: inherit;
 	font-size: inherit;
 	line-height: normal;
@@ -176,7 +176,7 @@ pre {
 }
 
 blockquote {
-	border-left: 5px solid rgba(0, 0, 0, 0.05);
+	border-left: 5px solid var(--webpress-line-soft, rgba(0, 0, 0, 0.05));
 	padding: 20px;
 	font-size: 1.2em;
 	font-style: italic;
@@ -191,7 +191,7 @@ blockquote p:last-child {
 table,
 th,
 td {
-	border: 1px solid rgba(0, 0, 0, 0.1);
+	border: 1px solid var(--webpress-line, rgba(0, 0, 0, 0.1));
 }
 
 table {
@@ -216,7 +216,7 @@ td {
 }
 
 hr {
-	background-color: rgba(0, 0, 0, 0.1);
+	background-color: var(--webpress-line, rgba(0, 0, 0, 0.1));
 	border: 0;
 	height: 1px;
 	margin-bottom: 40px;
@@ -238,7 +238,7 @@ h1 {
 	font-size: 42px;
 	margin-bottom: 20px;
 	line-height: 1.2em;
-	font-weight: normal;
+	font-weight: var(--webpress-heading-weight, normal);
 	text-transform: none;
 }
 
@@ -246,7 +246,7 @@ h2 {
 	font-size: 35px;
 	margin-bottom: 20px;
 	line-height: 1.2em;
-	font-weight: normal;
+	font-weight: var(--webpress-heading-weight, normal);
 	text-transform: none;
 }
 
@@ -254,7 +254,7 @@ h3 {
 	font-size: 29px;
 	margin-bottom: 20px;
 	line-height: 1.2em;
-	font-weight: normal;
+	font-weight: var(--webpress-heading-weight, normal);
 	text-transform: none;
 }
 
@@ -785,6 +785,7 @@ nav ul ul .menu-item-has-children .dropdown-menu-toggle,
 
 .main-title {
 	margin: 0;
+	font-family: var(--webpress-heading-font, inherit);
 	font-size: 25px;
 	line-height: 1.2em;
 	word-wrap: break-word;
@@ -1508,7 +1509,7 @@ nav.toggled ul ul.sub-menu {
 	transition: 0s;
 	visibility: hidden;
 	box-shadow: none;
-	border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+	border-bottom: 1px solid var(--webpress-line-soft, rgba(0, 0, 0, 0.05));
 }
 
 .main-navigation.toggled .main-nav ul ul li:last-child > ul {

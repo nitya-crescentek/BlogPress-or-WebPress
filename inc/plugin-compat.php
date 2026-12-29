@@ -279,10 +279,48 @@ if ( ! function_exists( 'webpress_woocommerce_theme_css' ) ) {
 		$css->add_property( 'color', $settings['form_button_text_color_hover'] );
 		$css->add_property( 'background-color', $settings['form_button_background_color_hover'] );
 
+		// WooCommerce uses fixed grays and white here, which only suit a white background.
+		if ( webpress_get_option( 'style_variation' ) ) {
+			$css->set_selector( '.woocommerce-message,.woocommerce-info,.woocommerce-error' );
+			$css->add_property( 'color', 'var(--contrast)' );
+
+			$css->set_selector( '.woocommerce div.product .woocommerce-tabs ul.tabs li.active' );
+			$css->add_property( 'background', 'none' );
+
+			$css->set_selector( '.woocommerce .woocommerce-breadcrumb a:not(:hover),.woocommerce div.product .woocommerce-tabs ul.tabs li:not(.active) a:not(:hover)' );
+			$css->add_property( 'color', 'var(--contrast-2)' );
+		}
+
 		if ( $css->css_output() ) {
 			wp_add_inline_style( 'webpress-woocommerce', $css->css_output() );
 		}
 	}
+}
+
+add_filter( 'body_class', 'webpress_woocommerce_dark_controls_class' );
+/**
+ * Turn on WooCommerce's own dark form fields for dark style variations.
+ *
+ * Without it the cart and checkout blocks put light labels on white fields.
+ *
+ * @since 1.1.0
+ *
+ * @param array $classes The body classes.
+ * @return array The updated body classes.
+ */
+function webpress_woocommerce_dark_controls_class( $classes ) {
+	if ( ! class_exists( 'WooCommerce' ) ) {
+		return $classes;
+	}
+
+	$custom = webpress_get_style_variation_custom_settings();
+
+	// Only dark variations set their own line color.
+	if ( ! empty( $custom['line'] ) ) {
+		$classes[] = 'has-dark-controls';
+	}
+
+	return $classes;
 }
 
 if ( ! function_exists( 'webpress_bbpress_css' ) ) {
